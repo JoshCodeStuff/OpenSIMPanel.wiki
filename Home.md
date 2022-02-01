@@ -4,6 +4,10 @@ This is (hopefully) the one stop shop for all things OpenSIMPanel! If you would 
 
 https://discord.gg/FxXTxsS7Az
 
+Bug Tracker: https://github.com/JoshCodeStuff/OpenSIMPanel/projects/4
+
+TO-DO: https://github.com/JoshCodeStuff/OpenSIMPanel/projects/2
+
 Thanks,
 
 Josh
